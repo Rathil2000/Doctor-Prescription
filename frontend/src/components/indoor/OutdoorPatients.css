@@ -1,0 +1,271 @@
+/* BACKGROUND */
+.outdoor-container {
+  flex: 1;
+  background: linear-gradient(180deg, #0097b2, #004860);
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+/* WHITE BOX */
+.outdoor-wrapper {
+  width: 78%;
+  background: white;
+  border-radius: 30px;
+  padding: 10px 45px;
+  position: relative;
+  min-height: 600px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* LEFT OVERLAP ICON */
+.patient-icon {
+  position: absolute;
+  left: -45px;
+  top: 90px;
+  width: 90px;
+  height: 90px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.patient-icon img {
+  width: 56px;
+  height: 56px;
+}
+
+/* HEADER */
+.outdoor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.outdoor-header h2 {
+  color: #004262;
+  font-weight: 600;
+  font-size: 24px;
+}
+.outdoor-header h2 span {
+  color: #00688f;
+  font-weight: bold;
+}
+
+/* SEARCH + ADD BUTTON */
+.right-controls {
+  display: flex;
+  gap: 12px;
+}
+
+/* SEARCH */
+.search-input {
+  padding: 10px 15px;
+  width: 260px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+}
+
+/* ADD BUTTON */
+.add-btn {
+  background: #0097b2;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+.add-btn:hover {
+  background: #007994;
+}
+
+/* GRID */
+.patients-grid {
+  /* margin-top: 15px; */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* PATIENT CARD */
+.patient-card {
+  background: #f7f7f7;
+  /* padding: 15px; */
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: .25s;
+}
+.patient-card:hover {
+  transform: translateY(-4px);
+}
+
+/* TOP ROW */
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0097b2;
+}
+
+.time-badge {
+  background: #0097b2;
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: white;
+  font-size: 11px;
+}
+
+/* TEXT */
+.name {
+  font-weight: 600;
+  margin-top: 8px;
+  font-size: 15px;
+}
+.disease {
+  font-size: 13px;
+  color: gray;
+}
+.mobile {
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* VISITED SECTION */
+.visited-section {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* NEW BADGE */
+.new-badge {
+  background: #fecf41;
+  color: #5b3e00;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+/* ============================= */
+/* NEW: ACTION BUTTONS (EDIT/DELETE) */
+/* ============================= */
+
+.action-buttons {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* EDIT */
+.edit-outdooPatient-btn {
+  flex: 1;
+  background: #3498db;
+  color: white;
+  padding: 8px 0;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+.edit-outdooPatient-btn:hover {
+  background: #2779b5;
+}
+
+/* DELETE */
+.delete-outdoorPatient-btn {
+  flex: 1;
+  background: #e74c3c;
+  color: white;
+  padding: 8px 0;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+.delete-outdoorPatient-btn:hover {
+  background: #c0392b;
+}
+
+/* EMPTY STATE */
+.no-patients {
+  margin-top: 40px;
+  text-align: center;
+  color: #444;
+  font-size: 18px;
+}
+
+/* PAGINATION */
+.pagination {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.pagination button {
+  background: #0097b2;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-weight: bold;
+  color: #004262;
+}
+
+/* ================== TOASTIFY CUSTOM COLORS ================== */
+
+.toast-success {
+  background: linear-gradient(90deg, #28a745, #4cd964) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.toast-error {
+  background: linear-gradient(90deg, #dc3545, #ff6b6b) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.toast-warning {
+  background: linear-gradient(90deg, #ffc107, #ffdd57) !important;
+  color: #000 !important;
+  font-weight: 500;
+}
+
+/* Toast body text */
+.Toastify__toast-body {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+/* Progress bar */
+.Toastify__progress-bar {
+  background: rgba(255, 255, 255, 0.7) !important;
+}

@@ -1,0 +1,134 @@
+/* OVERLAY BACKGROUND */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* POPUP BOX — SMALLER + 100% VISIBLE */
+.popup {
+  background: #ffffff;
+  width: 340px;                 /* Compact width */
+  max-height: 82vh;             /* Ensures popup always fits screen */
+  padding: 18px 22px;           /* Reduced padding */
+  border-radius: 12px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.18);
+  overflow-y: auto;             /* Scroll only inside if needed */
+  animation: popupShow 0.25s ease;
+}
+
+/* Popup Title */
+.popup h2 {
+  text-align: center;
+  color: #02425a;
+  margin-bottom: 14px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* FORM INPUTS — Compact */
+.popup form input,
+.popup form select {
+  width: 100%;
+  padding: 9px;                /* Smaller field height */
+  margin: 6px 0;               /* Tight spacing */
+  border-radius: 8px;
+  border: 1px solid #c8c8c8;
+  background: #fafafa;
+  font-size: 13px;             /* Reduced font size */
+  transition: 0.2s;
+}
+
+/* Focus Effect */
+.popup form input:focus,
+.popup form select:focus {
+  border-color: #0097b2;
+  background: #fff;
+  outline: none;
+}
+
+/* SUBMIT BUTTON */
+.popup button[type="submit"] {
+  width: 100%;
+  padding: 10px;               /* Compact button */
+  border-radius: 8px;
+  background: #0097b2;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.25s ease;
+}
+
+.popup button[type="submit"]:hover {
+  background: #037b91;
+}
+
+/* CANCEL BUTTON */
+.popup .cancel {
+  width: 100%;
+  padding: 10px;
+  background: #e8e8e8;
+  color: #444;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.popup .cancel:hover {
+  background: #d5d5d5;
+}
+
+/* ================== TOASTIFY CUSTOM COLORS ================== */
+
+.toast-success {
+  background: linear-gradient(90deg, #28a745, #4cd964) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.toast-error {
+  background: linear-gradient(90deg, #dc3545, #ff6b6b) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.toast-warning {
+  background: linear-gradient(90deg, #ffc107, #ffdd57) !important;
+  color: #000 !important;
+  font-weight: 500;
+}
+
+/* Toast body text */
+.Toastify__toast-body {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+/* Progress bar */
+.Toastify__progress-bar {
+  background: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* ANIMATION */
+@keyframes popupShow {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* SCROLLBAR INSIDE POPUP (SMALL + CLEAN) */
+.popup::-webkit-scrollbar {
+  width: 6px;
+}
+
+.popup::-webkit-scrollbar-thumb {
+  background: #cccccc;
+  border-radius: 8px;
+}

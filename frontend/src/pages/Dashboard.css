@@ -1,0 +1,30 @@
+/* MAIN DASHBOARD LAYOUT */
+.dashboard-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(90deg, #0097b2, #004860);
+}
+
+/* RIGHT SIDE CONTENT WRAPPER */
+.right-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ENSURE CONTENT AREA SCROLLS IF NEEDED */
+.right-wrapper > *:last-child {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+}
+
+/* TO MAKE HEADER LOOK GOOD ON ALL COMPONENTS */
+.top-panel,
+.header {
+  background: transparent;
+}

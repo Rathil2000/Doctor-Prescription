@@ -1,0 +1,218 @@
+/* MAIN CONTAINER */
+.doctor-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(90deg, #0097b2, #004860);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+/* WRAPPER */
+.doctors-wrapper {
+  position: relative;
+  width: 80%;
+  max-width: 1250px;
+}
+
+/* WHITE BOX */
+.doctor-box {
+  background: #ffffff;
+  border-radius: 25px;
+  padding: 20px 20px 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+  width: 100%;
+}
+
+/* FLOATING ICON */
+.doctor-icon {
+  position: absolute;
+  top: 70px;
+  left: -40px;
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.doctor-icon img {
+  width: 42px;
+}
+
+/* HEADER */
+.doctor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.doctor-header h2 {
+  font-size: 24px;
+  color: #02425a;
+  font-weight: 600;
+}
+
+.doctor-header h2 span {
+  color: #0097b2;
+  font-weight: 700;
+}
+
+/* ADD BUTTON */
+.add-btn {
+  background: #0097b2;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.25s ease-in-out;
+}
+
+.add-btn:hover {
+  background: #037b91;
+}
+
+/* TABLE STYLING */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th {
+  background: #f0f8ff;
+  padding: 12px;
+  font-size: 15px;
+  color: #02425a;
+  border-bottom: 2px solid #ccc;
+  text-align: left;
+}
+
+table td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* ALIGN EDIT BUTTON */
+.action-btn {
+  margin-top: 4px;
+}
+
+/* EDIT BUTTON - Premium Themed */
+.doctor-edit-btn {
+  padding: 7px 16px;
+  background: linear-gradient(135deg, #0097b2, #037b91);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+  transition: 0.25s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Hover Animation */
+.doctor-edit-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #00a8c4, #0491a9);
+  box-shadow: 0px 5px 12px rgba(0,0,0,0.2);
+}
+
+/* Icon adjustment (if using emoji or SVG) */
+.doctor-edit-btn svg, 
+.doctor-edit-btn span {
+  font-size: 14px;
+}
+
+
+/* TOGGLE SWITCH */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #ccc;
+  transition: 0.4s;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 3px;
+  background: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background: #0097b2;
+}
+
+input:checked + .slider:before {
+  transform: translateX(24px);
+}
+
+
+/* ================== TOASTIFY CUSTOM COLORS ================== */
+
+.toast-success {
+  background: linear-gradient(90deg, #28a745, #4cd964) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.toast-error {
+  background: linear-gradient(90deg, #dc3545, #ff6b6b) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.toast-warning {
+  background: linear-gradient(90deg, #ffc107, #ffdd57) !important;
+  color: #000 !important;
+  font-weight: 500;
+}
+
+/* Toast body text */
+.Toastify__toast-body {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+/* Progress bar */
+.Toastify__progress-bar {
+  background: rgba(255, 255, 255, 0.7) !important;
+}

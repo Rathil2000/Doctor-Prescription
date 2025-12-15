@@ -1,0 +1,154 @@
+/* BACKDROP */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* MAIN BOX */
+.popup {
+  width: 420px;
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  animation: show .3s ease;
+  text-align: center;
+}
+
+@keyframes show {
+  from { transform: scale(.95); opacity:0; }
+  to { transform: scale(1); opacity:1; }
+}
+
+.popup h2 {
+  margin-bottom: 15px;
+  font-size: 24px;
+  color: #007b8f;
+  font-weight: 600;
+}
+
+/* INPUT FIELDS */
+.popup input,
+.popup select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.popup input:focus,
+.popup select:focus {
+  border-color: #0097b2;
+  outline: none;
+}
+
+/* FILE INPUT */
+.file-wrapper input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  cursor: pointer;
+  background: white;
+}
+
+/* ⭐ EDIT MODE IMAGE PREVIEW */
+.edit-preview-img {
+  width: 90px;
+  height: 90px;
+  margin-top: 10px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2px solid #0097b2;
+}
+
+/* TIME FIELD */
+.time-wrapper {
+  margin-top: 6px;
+}
+
+/* MUI FIELD FIX */
+.MuiInputBase-root {
+  width: 100% !important;
+  border-radius: 6px !important;
+  background: #fff !important;
+}
+
+.MuiOutlinedInput-input {
+  padding: 10px !important;
+  font-size: 15px !important;
+}
+
+.MuiSvgIcon-root {
+  font-size: 20px !important;
+  color: #0097b2;
+}
+
+/* SUBMIT BUTTON */
+.popup button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background: #0097b2;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-top: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.popup button[type="submit"]:hover {
+  background: #007089;
+}
+
+/* CANCEL BUTTON */
+.popup .cancel {
+  width: 100%;
+  padding: 10px;
+  background: #ddd;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+}
+
+.popup .cancel:hover {
+  background: #c7c7c7;
+}
+
+/* ================== TOASTIFY CUSTOM COLORS ================== */
+
+.toast-success {
+  background: linear-gradient(90deg, #28a745, #4cd964) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.toast-error {
+  background: linear-gradient(90deg, #dc3545, #ff6b6b) !important;
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.toast-warning {
+  background: linear-gradient(90deg, #ffc107, #ffdd57) !important;
+  color: #000 !important;
+  font-weight: 500;
+}
+
+/* Toast body text */
+.Toastify__toast-body {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+/* Progress bar */
+.Toastify__progress-bar {
+  background: rgba(255, 255, 255, 0.7) !important;
+}
